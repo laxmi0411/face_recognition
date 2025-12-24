@@ -1,0 +1,14 @@
+{
+    "faculty1": {
+        "password": "faculty123",
+        "role": "Faculty"
+    },
+    "student1": {
+        "password": "student123",
+        "role": "Student"
+    },
+    "admin": {
+        "password": "admin123",
+        "role": "Admin"
+    }
+}

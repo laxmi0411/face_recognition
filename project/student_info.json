@@ -1,0 +1,23 @@
+{
+    "01_CSE_Sem 8": {
+        "student_id": "01",
+        "name": "lakshmi",
+        "department": "CSE",
+        "semester": "Sem 8",
+        "registered_date": "2025-12-14 21:55:59"
+    },
+    "02_ECE_Sem 1": {
+        "student_id": "02",
+        "name": "laki",
+        "department": "ECE",
+        "semester": "Sem 1",
+        "registered_date": "2025-12-14 22:07:05"
+    },
+    "001_CSE_Sem 1": {
+        "student_id": "001",
+        "name": "lk",
+        "department": "CSE",
+        "semester": "Sem 1",
+        "registered_date": "2025-12-15 21:09:56"
+    }
+}
